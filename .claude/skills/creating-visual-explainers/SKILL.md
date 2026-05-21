@@ -5,7 +5,7 @@ description: Generates an illustrated HTML page about any topic and deploys it t
 
 # Creating Visual Explainers
 
-任意のトピックについて、前提知識がなくても理解できる図解HTMLを生成し、surge.shに公開する。品質基準は「入社したての新卒社会人が読んでも腹落ちする明快さ」だが、この基準は出力には表示しない。
+任意のトピックについて、前提知識がなくても理解できる図解HTMLを生成し、surge.shに公開する。表記は AI-ZEMI 向け（`../../references/terminology-replacements.md` を参照）。フッター・タイトルは `references/base.html` のテンプレートを維持する。品質基準は「入社したての新卒社会人が読んでも腹落ちする明快さ」だが、この基準は出力には表示しない。
 
 ## 依存
 
@@ -20,7 +20,7 @@ description: Generates an illustrated HTML page about any topic and deploys it t
 
 存在しない場合、以下を伝えて終了:
 
-> テンプレートファイルが見つかりません。スキルのフォルダ構成が壊れている可能性があります。運営に連絡してください。
+> テンプレートファイルが見つかりません。スキルのフォルダ構成が壊れている可能性があります。AI-ZEMI 運営に連絡してください。
 
 ### Step 1: 模範回答の読み込み
 
